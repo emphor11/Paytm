@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "paytm",
+			"path": "."
+		},
+		{
+			"name": "Frontend",
+			"path": "../Downloads/payapp-frontend/Frontend"
+		}
+	],
+	"settings": {}
+}
